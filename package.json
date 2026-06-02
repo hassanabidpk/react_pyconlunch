@@ -23,7 +23,7 @@
     "preset": "jest-expo"
   },
   "dependencies": {
-    "expo": "^19.0.0",
+    "expo": "^48.0.0",
     "react": "16.0.0-alpha.12",
     "react-native": "^0.46.1",
     "react-navigation": "^1.0.0-beta.11"
